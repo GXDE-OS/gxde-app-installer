@@ -1,6 +1,6 @@
 # Maintainer: CharOfString <root@charofstring.cc>
 pkgname=gxde-app-installer
-pkgver=1.1.2
+pkgver=1.1.3
 pkgrel=1
 pkgdesc='GXDE application install helper (APT-based)'
 arch=('any')

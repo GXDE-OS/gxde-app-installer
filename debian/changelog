@@ -1,3 +1,11 @@
+gxde-app-installer (1.1.3) UNRELEASED; urgency=medium
+
+  * 安全修复：安装需要管理员认证，不再允许任意用户无密码以 root 运行。
+  * 将安装确认移到提权之前，由调用者以普通用户身份确认。
+  * 移除 xhost +，避免其他用户访问调用者的 X 显示。
+
+ -- shenmo <shenmo@spark-app.store>  Fri, 25 Dec 2026 00:00:00 +0800
+
 gxde-app-installer (1.1.2) UNRELEASED; urgency=low
 
   * use aptss if possible,use garma if no bug
